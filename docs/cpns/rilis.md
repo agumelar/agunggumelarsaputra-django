@@ -350,3 +350,4 @@ Soal lama masuk dengan status draf. Subtopiknya diambil apa adanya dari data lam
   - 50 soal lama belum disalin.
 - D.7.1, `cpns_impor_soal_lama --coba`: 50 soal masuk, 205 dilewati karena sama, 21 perlu cek.
 - D.7.2: grup soal dengan sidik sama tetapi isi berbeda: 0.
+- D.7.3: `cpns_impor_soal_lama` dijalankan sekali pada 2026-11-12. Hasilnya 50 soal draf (TWK 15, TIU 15, TKP 15, PEDAGOGIK 5), 21 di antaranya perlu cek. Tabel lama tetap 255 baris. Percobaan ulang dengan `--coba` menyalin 0 soal.
