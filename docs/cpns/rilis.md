@@ -318,4 +318,35 @@ Soal lama masuk dengan status draf. Subtopiknya diambil apa adanya dari data lam
 
 ## Catatan rilis
 
-(Diisi setelah deploy: tanggal, commit, hasil `cpns_cek_produksi`, jumlah soal lama yang disalin, dan hasil uji asap.)
+### Rilis 2026-11-12 (commit f1c75e3)
+
+**Persiapan**
+- D.1: suite 649 tes lolos di Postgres sementara di VPS. Tidak ada tes yang dilewati. Kontainer uji sudah dibersihkan.
+- D.2: nginx meneruskan `Host` dan `X-Forwarded-Proto` ke `127.0.0.1:8080`, dan TLS cpns valid.
+  - `.env` lama memuat `ALLOWED_HOSTS=localhost,127.0.0.1` dan kunci `django-insecure-`. Keduanya sudah diganti.
+  - Domain `rpl.smkn1rongga.sch.id` (DNS ke Hostinger) dan `learninghub.smkn1rongga.sch.id` (tanpa DNS) tidak mengarah ke VPS ini.
+- D.2.2: akun superuser `agumelar` masih memakai kata sandi bawaan lama. Pemilik memutuskan tetap memakainya. Risikonya: siapa pun yang membaca riwayat repo bisa masuk sebagai admin. Disarankan menggantinya secepatnya.
+
+**Deploy**
+- D.3: backup di `~/backup/ags_db-20261112-0107.dump`. Salinan `.env` di `~/backup/env-20261112-0109`.
+- D.5: `.env` diperbarui:
+  - `DJANGO_SECRET_KEY` baru (87 karakter).
+  - `ALLOWED_HOSTS` dan `CSRF_TRUSTED_ORIGINS` diisi lima domain.
+  - `DB_*` dan `POSTGRES_*` diisi dari kontainer database, nilainya tetap sama.
+- D.6:
+  - Migrasi `accounts.0003-0004` dan `cpns.0002-0010` berhasil.
+  - Gunicorn berjalan.
+  - `check --deploy` tanpa ERROR. Peringatan W005, W008, W019, dan W021 memang disengaja.
+
+**Pemeriksaan sesudah deploy**
+- Uji asap dengan curl dari VPS:
+  - Status 200: beranda, masuk, daftar, premium, syarat, privasi cpns. Juga beranda situs utama (dengan dan tanpa www) dan `/accounts/login/`.
+  - Status 301: `/exam/skd-bkn-01/` dialihkan ke `/dasbor/`.
+- D.7.1, `cpns_cek_produksi`, ada 5 butir yang perlu tindakan:
+  - akun staf bersandi: `agumelar`, `guru_agung`;
+  - nomor WA dan harga belum diisi;
+  - syarat dan privasi masih draf;
+  - soal tayang 0;
+  - 50 soal lama belum disalin.
+- D.7.1, `cpns_impor_soal_lama --coba`: 50 soal masuk, 205 dilewati karena sama, 21 perlu cek.
+- D.7.2: grup soal dengan sidik sama tetapi isi berbeda: 0.
