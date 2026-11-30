@@ -1,0 +1,178 @@
+[
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Jejaring Kerja",
+    "tingkat": "sedang",
+    "teks": "Anda ditugaskan menyusun program bersama sebuah instansi lain yang belum Anda kenal. Langkah pertama Anda ...",
+    "opsi_a": "Menunggu instansi itu menghubungi Anda lebih dulu",
+    "opsi_b": "Mempelajari profil dan program instansi itu sebelum menghubungi mereka",
+    "opsi_c": "Menghubungi narahubung instansi itu dan mengajak rapat awal untuk menyamakan tujuan dan membagi tugas",
+    "opsi_d": "Meminta atasan saja yang berkomunikasi dengan mereka",
+    "opsi_e": "Menyusun program sendiri lalu mengirimkan hasilnya kepada mereka",
+    "bobot": {
+      "A": 3,
+      "B": 4,
+      "C": 5,
+      "D": 2,
+      "E": 1
+    },
+    "pembahasan_konsep": "Jejaring kerja dibangun dengan komunikasi aktif sejak awal. Kesepakatan tujuan dan pembagian tugas membuat kerja sama berjalan lancar.",
+    "pembahasan_pengecoh": "Opsi B adalah persiapan yang baik, tetapi belum memulai kerja sama. Opsi A pasif. Opsi D melempar tugas ke atasan. Opsi E mengabaikan peran mitra, sehingga program mudah ditolak.",
+    "pembahasan_cepat": "Pilih tindakan yang aktif membuka komunikasi dan menyamakan tujuan."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Jejaring Kerja",
+    "tingkat": "sedang",
+    "teks": "Rekan dari bagian lain sering terlambat mengirim data yang Anda perlukan untuk laporan. Sikap Anda ...",
+    "opsi_a": "Mencari data dari sumber lain tanpa memberi tahu rekan tersebut",
+    "opsi_b": "Mengingatkannya dengan sopan beberapa hari sebelum tenggat",
+    "opsi_c": "Mengajaknya berbicara untuk mencari penyebab keterlambatan dan menyepakati jadwal pengiriman bersama",
+    "opsi_d": "Melapor kepada atasan agar rekan itu ditegur",
+    "opsi_e": "Membiarkan saja dan menyalahkan rekan itu bila laporan terlambat",
+    "bobot": {
+      "A": 2,
+      "B": 4,
+      "C": 5,
+      "D": 3,
+      "E": 1
+    },
+    "pembahasan_konsep": "Masalah antarbagian paling baik diselesaikan dengan komunikasi langsung dan kesepakatan bersama, sehingga hubungan kerja tetap baik.",
+    "pembahasan_pengecoh": "Opsi B membantu, tetapi tidak menyelesaikan penyebabnya. Opsi D terlalu cepat membawa masalah ke atasan. Opsi A berisiko memakai data yang tidak sesuai dan merusak kepercayaan. Opsi E tidak menyelesaikan masalah dan menyalahkan orang lain.",
+    "pembahasan_cepat": "Cari akar masalah bersama, lalu buat kesepakatan."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Jejaring Kerja",
+    "tingkat": "mudah",
+    "teks": "Dalam rapat lintas instansi, usulan Anda ditolak oleh sebagian besar peserta. Sikap Anda ...",
+    "opsi_a": "Diam dan tidak aktif lagi dalam rapat berikutnya",
+    "opsi_b": "Menerima keputusan meskipun belum sepenuhnya setuju",
+    "opsi_c": "Menerima keputusan, mendukung pelaksanaannya, dan mencatat masukan untuk memperbaiki usulan berikutnya",
+    "opsi_d": "Meminta waktu tambahan untuk menjelaskan ulang usulan",
+    "opsi_e": "Menyatakan tidak akan membantu pelaksanaan keputusan itu",
+    "bobot": {
+      "A": 2,
+      "B": 4,
+      "C": 5,
+      "D": 3,
+      "E": 1
+    },
+    "pembahasan_konsep": "Dalam kerja sama, keputusan bersama dihormati dan didukung. Penolakan dijadikan bahan belajar untuk usulan berikutnya.",
+    "pembahasan_pengecoh": "Opsi B menerima, tetapi belum mendukung secara aktif. Opsi D wajar, tetapi bisa terkesan memaksakan pendapat. Opsi A merusak kerja sama. Opsi E menolak keputusan bersama.",
+    "pembahasan_cepat": "Hormati keputusan, dukung pelaksanaannya, dan belajar dari masukan."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Jejaring Kerja",
+    "tingkat": "mudah",
+    "teks": "Asosiasi profesi mengundang Anda mengikuti pelatihan bersama pada hari libur. Pelatihan itu berkaitan dengan bidang kerja Anda. Sikap Anda ...",
+    "opsi_a": "Mengikuti pelatihan karena menambah kemampuan sekaligus memperluas jejaring kerja",
+    "opsi_b": "Mengikuti hanya jika ada sertifikat",
+    "opsi_c": "Mengikuti pelatihan jika materinya benar-benar sesuai dengan tugas Anda",
+    "opsi_d": "Meminta materi pelatihan dari rekan yang ikut",
+    "opsi_e": "Menolak karena hari libur hanya untuk istirahat",
+    "bobot": {
+      "A": 5,
+      "B": 2,
+      "C": 4,
+      "D": 3,
+      "E": 1
+    },
+    "pembahasan_konsep": "Kegiatan bersama asosiasi profesi bermanfaat untuk menambah kemampuan dan relasi kerja yang bisa mendukung tugas.",
+    "pembahasan_pengecoh": "Opsi C positif, tetapi kurang memandang manfaat jejaring. Opsi D hanya mendapat materi tanpa relasi. Opsi B berorientasi pada sertifikat, bukan manfaat. Opsi E menutup peluang belajar.",
+    "pembahasan_cepat": "Pilih yang menambah kemampuan dan jejaring sekaligus."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Jejaring Kerja",
+    "tingkat": "sulit",
+    "teks": "Instansi lain meminta data yang dikelola unit Anda untuk program bersama. Data itu memuat informasi pribadi warga. Sikap Anda ...",
+    "opsi_a": "Mengirim data setelah mendapat persetujuan atasan",
+    "opsi_b": "Menolak karena data itu milik unit Anda",
+    "opsi_c": "Mengirim seluruh data apa adanya agar urusan cepat selesai",
+    "opsi_d": "Memeriksa aturan berbagi data, meminta persetujuan atasan, lalu mengirim hanya data yang diperlukan dengan cara yang aman",
+    "opsi_e": "Meminta mereka mengajukan surat permohonan tanpa menjelaskan prosedurnya",
+    "bobot": {
+      "A": 4,
+      "B": 2,
+      "C": 1,
+      "D": 5,
+      "E": 3
+    },
+    "pembahasan_konsep": "Kerja sama antarinstansi perlu didukung, tetapi data pribadi warga wajib dilindungi. Berbagi data harus mengikuti aturan dan secukupnya.",
+    "pembahasan_pengecoh": "Opsi A sudah meminta izin, tetapi belum membatasi data dan memastikan keamanannya. Opsi E mengikuti prosedur, tetapi kurang membantu mitra. Opsi B menghambat kerja sama. Opsi C berisiko membocorkan data pribadi warga.",
+    "pembahasan_cepat": "Dukung kerja sama, tetapi lindungi data: izin, secukupnya, dan aman."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Jejaring Kerja",
+    "tingkat": "mudah",
+    "teks": "Anda pegawai baru dan belum mengenal rekan-rekan di kantor. Sikap Anda ...",
+    "opsi_a": "Fokus pada pekerjaan dan berkenalan seperlunya saja",
+    "opsi_b": "Menghindari obrolan agar tidak dianggap sok akrab",
+    "opsi_c": "Aktif berkenalan, bertanya, dan menawarkan bantuan sesuai kemampuan",
+    "opsi_d": "Berkenalan dengan rekan satu ruangan terlebih dahulu",
+    "opsi_e": "Menunggu diperkenalkan oleh atasan",
+    "bobot": {
+      "A": 2,
+      "B": 1,
+      "C": 5,
+      "D": 4,
+      "E": 3
+    },
+    "pembahasan_konsep": "Jejaring kerja dimulai dari sikap terbuka dan aktif membangun hubungan baik dengan rekan.",
+    "pembahasan_pengecoh": "Opsi D sudah baik, tetapi lingkupnya masih sempit. Opsi E pasif. Opsi A membatasi hubungan kerja. Opsi B menutup diri.",
+    "pembahasan_cepat": "Pilih sikap yang paling aktif membangun hubungan dan saling membantu."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Jejaring Kerja",
+    "tingkat": "sulit",
+    "teks": "Dalam tim lintas bagian, dua anggota berselisih sehingga pekerjaan tim terhambat. Anda bukan ketua tim. Sikap Anda ...",
+    "opsi_a": "Mengajak keduanya berdiskusi bersama dengan fokus pada tujuan tim dan mencari jalan tengah",
+    "opsi_b": "Melaporkan kepada ketua tim agar ia yang menyelesaikan",
+    "opsi_c": "Membagi ulang tugas agar keduanya tidak perlu bekerja sama",
+    "opsi_d": "Berbicara dengan masing-masing secara terpisah untuk memahami masalahnya",
+    "opsi_e": "Membiarkan karena bukan urusan Anda",
+    "bobot": {
+      "A": 5,
+      "B": 3,
+      "C": 2,
+      "D": 4,
+      "E": 1
+    },
+    "pembahasan_konsep": "Anggota tim ikut menjaga kerja sama. Konflik diselesaikan dengan dialog yang berfokus pada tujuan bersama.",
+    "pembahasan_pengecoh": "Opsi D langkah awal yang baik, tetapi belum mempertemukan keduanya. Opsi B wajar, tetapi tidak ikut berperan. Opsi C menghindari konflik dan bukan wewenang Anda. Opsi E membiarkan pekerjaan tim terhambat.",
+    "pembahasan_cepat": "Pertemukan pihak yang berselisih dan arahkan pada tujuan bersama."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Jejaring Kerja",
+    "tingkat": "sedang",
+    "teks": "Anda ditunjuk menjadi narahubung program dengan masyarakat sebuah desa. Sikap Anda ...",
+    "opsi_a": "Mengunjungi desa setiap ada kegiatan program",
+    "opsi_b": "Meneruskan semua pertanyaan warga kepada atasan",
+    "opsi_c": "Membangun komunikasi rutin dengan perangkat desa dan tokoh masyarakat, serta mencatat masukan warga",
+    "opsi_d": "Menghubungi perangkat desa hanya jika ada masalah",
+    "opsi_e": "Menolak tugas karena merasa tidak cocok dengan pekerjaan lapangan",
+    "bobot": {
+      "A": 4,
+      "B": 2,
+      "C": 5,
+      "D": 3,
+      "E": 1
+    },
+    "pembahasan_konsep": "Narahubung yang baik menjaga komunikasi yang rutin dan dua arah, sehingga program diterima dan masukan warga tersampaikan.",
+    "pembahasan_pengecoh": "Opsi A hadir saat kegiatan, tetapi komunikasinya belum rutin. Opsi D hanya bergerak saat ada masalah. Opsi B tidak menjalankan peran narahubung. Opsi E menolak tugas.",
+    "pembahasan_cepat": "Narahubung berarti komunikasi rutin dan dua arah."
+  }
+]

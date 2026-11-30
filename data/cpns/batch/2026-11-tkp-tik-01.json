@@ -1,0 +1,178 @@
+[
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Teknologi Informasi dan Komunikasi",
+    "tingkat": "mudah",
+    "teks": "Kantor mulai memakai aplikasi persuratan elektronik yang baru, tetapi Anda belum menguasainya. Sikap Anda ...",
+    "opsi_a": "Mengeluh bahwa aplikasi baru menyulitkan pekerjaan",
+    "opsi_b": "Meminta rekan mengerjakan bagian yang memakai aplikasi baru",
+    "opsi_c": "Mengikuti pelatihan yang diadakan kantor",
+    "opsi_d": "Tetap memakai cara lama selama masih bisa",
+    "opsi_e": "Mempelajari panduan, mengikuti pelatihan, dan bertanya kepada rekan yang paham sampai Anda bisa",
+    "bobot": {
+      "A": 1,
+      "B": 3,
+      "C": 4,
+      "D": 2,
+      "E": 5
+    },
+    "pembahasan_konsep": "ASN perlu adaptif terhadap teknologi baru dan aktif belajar agar layanan menjadi lebih cepat.",
+    "pembahasan_pengecoh": "Opsi C baik, tetapi belum berusaha lebih jauh. Opsi B bergantung pada orang lain. Opsi D menolak perubahan secara halus. Opsi A tidak membangun.",
+    "pembahasan_cepat": "Pilih sikap belajar aktif sampai mampu."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Teknologi Informasi dan Komunikasi",
+    "tingkat": "sedang",
+    "teks": "Anda menerima surel yang tampak berasal dari kantor. Surel itu berisi tautan dan meminta Anda memasukkan kata sandi akun kantor. Sikap Anda ...",
+    "opsi_a": "Bertanya kepada rekan apakah mereka menerima surel serupa",
+    "opsi_b": "Membuka tautan untuk memeriksa, tetapi tidak mengisi apa pun",
+    "opsi_c": "Tidak membuka tautan, melaporkan surel itu kepada tim TI, lalu menghapusnya sesuai arahan",
+    "opsi_d": "Mengabaikan dan menghapus surel itu",
+    "opsi_e": "Mengisi kata sandi karena surel tampak berasal dari kantor",
+    "bobot": {
+      "A": 3,
+      "B": 2,
+      "C": 5,
+      "D": 4,
+      "E": 1
+    },
+    "pembahasan_konsep": "Surel yang meminta kata sandi lewat tautan adalah ciri penipuan (phishing). Melapor ke tim TI membantu melindungi rekan lain.",
+    "pembahasan_pengecoh": "Opsi D aman bagi Anda, tetapi rekan lain tetap berisiko. Opsi A belum menyelesaikan masalah. Opsi B tetap berisiko karena tautan bisa memasang program jahat. Opsi E memberikan akses akun kepada penipu.",
+    "pembahasan_cepat": "Jangan klik, laporkan ke tim TI."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Teknologi Informasi dan Komunikasi",
+    "tingkat": "sedang",
+    "teks": "Akun rekan Anda terkunci. Ia meminta meminjam akun Anda untuk mengunggah dokumen ke sistem kantor. Sikap Anda ...",
+    "opsi_a": "Langsung memberikan kata sandi Anda",
+    "opsi_b": "Menawarkan diri mengunggah dokumen itu lewat akun Anda setelah memeriksa isinya dan memberi tahu atasan",
+    "opsi_c": "Menyarankan ia menunggu sampai akunnya pulih",
+    "opsi_d": "Tidak meminjamkan akun, lalu membantunya menghubungi admin agar akunnya dibuka",
+    "opsi_e": "Meminjamkan akun, lalu mengganti kata sandi setelahnya",
+    "bobot": {
+      "A": 1,
+      "B": 4,
+      "C": 3,
+      "D": 5,
+      "E": 2
+    },
+    "pembahasan_konsep": "Akun kerja bersifat pribadi dan menjadi tanggung jawab pemiliknya. Berbagi kata sandi melanggar keamanan informasi.",
+    "pembahasan_pengecoh": "Opsi B tidak membocorkan kata sandi, tetapi Anda ikut bertanggung jawab atas dokumen orang lain. Opsi C aman, tetapi tidak membantu. Opsi E tetap membuka akun Anda untuk orang lain. Opsi A paling berisiko.",
+    "pembahasan_cepat": "Jangan bagikan akun. Bantu lewat jalur admin."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Teknologi Informasi dan Komunikasi",
+    "tingkat": "sedang",
+    "teks": "Beredar berita viral tentang kebijakan instansi Anda yang belum jelas kebenarannya. Sikap Anda ...",
+    "opsi_a": "Bertanya di grup kantor apakah berita itu benar",
+    "opsi_b": "Langsung menyebarkan karena menyangkut instansi sendiri",
+    "opsi_c": "Meneruskan ke keluarga dengan catatan belum tentu benar",
+    "opsi_d": "Tidak menyebarkan dan menunggu penjelasan dari instansi",
+    "opsi_e": "Memeriksa ke sumber instansi, tidak menyebarkannya, dan meluruskan dengan informasi yang benar bila perlu",
+    "bobot": {
+      "A": 3,
+      "B": 1,
+      "C": 2,
+      "D": 4,
+      "E": 5
+    },
+    "pembahasan_konsep": "ASN perlu cermat bermedia sosial: memeriksa kebenaran informasi dan ikut meluruskan berita yang keliru.",
+    "pembahasan_pengecoh": "Opsi D aman, tetapi pasif. Opsi A masih bisa memperluas sebaran berita yang belum pasti. Opsi C tetap menyebarkan meski diberi catatan. Opsi B menyebarkan kabar yang belum jelas.",
+    "pembahasan_cepat": "Periksa dulu, jangan sebarkan, lalu luruskan."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Teknologi Informasi dan Komunikasi",
+    "tingkat": "mudah",
+    "teks": "Anda diminta membuat konten media sosial instansi, padahal Anda belum mahir membuat desain. Sikap Anda ...",
+    "opsi_a": "Memakai gambar dari internet tanpa memeriksa izin penggunaannya",
+    "opsi_b": "Meminta rekan yang mahir untuk membuatkan seluruhnya",
+    "opsi_c": "Membuat konten sederhana sesuai kemampuan dan pedoman",
+    "opsi_d": "Menunda tugas sampai ada pelatihan desain",
+    "opsi_e": "Belajar dari tutorial dan meminta masukan rekan, lalu membuat konten sesuai pedoman instansi",
+    "bobot": {
+      "A": 1,
+      "B": 3,
+      "C": 4,
+      "D": 2,
+      "E": 5
+    },
+    "pembahasan_konsep": "Keterbatasan kemampuan diatasi dengan belajar dan bekerja sama, sambil tetap taat pedoman dan hak cipta.",
+    "pembahasan_pengecoh": "Opsi C tetap menyelesaikan tugas, tetapi kurang berusaha meningkatkan mutu. Opsi B melempar tugas. Opsi D menunda pekerjaan. Opsi A berisiko melanggar hak cipta.",
+    "pembahasan_cepat": "Belajar, minta masukan, dan taati pedoman."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Teknologi Informasi dan Komunikasi",
+    "tingkat": "sulit",
+    "teks": "Anda perlu lembur di rumah memakai laptop kantor yang berisi data pribadi warga. Sikap Anda ...",
+    "opsi_a": "Meminta izin atasan, memastikan laptop terkunci kata sandi dan data terlindungi, serta tidak memakai wifi publik",
+    "opsi_b": "Menyalin data ke flashdisk pribadi tanpa izin",
+    "opsi_c": "Menyelesaikan lembur di kantor saja agar data tidak dibawa keluar",
+    "opsi_d": "Mengirim data ke surel pribadi agar bisa dibuka di rumah",
+    "opsi_e": "Membawa pulang laptop setelah mendapat izin, tanpa langkah pengamanan tambahan",
+    "bobot": {
+      "A": 5,
+      "B": 1,
+      "C": 4,
+      "D": 2,
+      "E": 3
+    },
+    "pembahasan_konsep": "Data pribadi warga wajib dilindungi. Bekerja di luar kantor boleh jika ada izin dan pengamanan yang cukup.",
+    "pembahasan_pengecoh": "Opsi C aman, tetapi kurang luwes bila pekerjaan memang perlu diselesaikan di rumah. Opsi E sudah berizin, tetapi data kurang terlindungi. Opsi D memindahkan data ke akun pribadi yang tidak diawasi kantor. Opsi B paling berisiko bocor.",
+    "pembahasan_cepat": "Izin dan pengamanan harus ada bersama-sama."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Teknologi Informasi dan Komunikasi",
+    "tingkat": "mudah",
+    "teks": "Saat rapat daring, koneksi internet Anda sering terputus. Sikap Anda ...",
+    "opsi_a": "Keluar dari rapat dan menunggu notulen",
+    "opsi_b": "Membiarkannya dan tidak mengikuti rapat lagi",
+    "opsi_c": "Mematikan kamera agar koneksi lebih stabil",
+    "opsi_d": "Memberi tahu moderator dan meminta rekaman rapat",
+    "opsi_e": "Beralih ke koneksi cadangan, memberi tahu moderator, dan menyusul bagian rapat yang terlewat dari catatan rapat",
+    "bobot": {
+      "A": 2,
+      "B": 1,
+      "C": 3,
+      "D": 4,
+      "E": 5
+    },
+    "pembahasan_konsep": "Rapat daring menuntut kesiapan perangkat dan koneksi. Kendala teknis diatasi dengan solusi dan komunikasi.",
+    "pembahasan_pengecoh": "Opsi D komunikatif, tetapi belum memperbaiki koneksi. Opsi C membantu sedikit, tetapi tanpa memberi tahu moderator. Opsi A meninggalkan rapat. Opsi B tidak bertanggung jawab.",
+    "pembahasan_cepat": "Atasi kendala teknis dan tetap terhubung dengan rapat."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Teknologi Informasi dan Komunikasi",
+    "tingkat": "sedang",
+    "teks": "Atasan meminta laporan bulanan dibuat dengan lembar kerja yang bisa menghitung otomatis. Selama ini laporan dihitung manual. Sikap Anda ...",
+    "opsi_a": "Tetap menghitung manual, lalu memindahkan hasilnya ke lembar kerja",
+    "opsi_b": "Membuat templat dengan rumus untuk pekerjaan Anda sendiri",
+    "opsi_c": "Menolak karena cara manual lebih Anda kuasai",
+    "opsi_d": "Membuat templat dengan rumus, mengujinya, lalu membagikan panduannya kepada rekan",
+    "opsi_e": "Mengambil templat dari internet dan langsung memakainya tanpa diuji",
+    "bobot": {
+      "A": 2,
+      "B": 4,
+      "C": 1,
+      "D": 5,
+      "E": 3
+    },
+    "pembahasan_konsep": "Teknologi dipakai untuk membuat kerja lebih cepat dan tepat. Hasilnya diuji dan dibagikan agar tim ikut terbantu.",
+    "pembahasan_pengecoh": "Opsi B sudah memakai teknologi, tetapi manfaatnya belum dibagikan. Opsi E berisiko salah hitung karena tidak diuji. Opsi A tidak mengikuti arahan. Opsi C menolak perubahan.",
+    "pembahasan_cepat": "Buat, uji, lalu bagikan."
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Anti Radikalisme",
+    "tingkat": "mudah",
+    "teks": "Anda menerima pesan berantai yang mengajak membenci kelompok agama tertentu. Sikap Anda ...",
+    "opsi_a": "Membiarkan pesan itu tanpa tanggapan",
+    "opsi_b": "Meneruskannya karena isinya sejalan dengan pendapat Anda",
+    "opsi_c": "Tidak menyebarkannya dan menghapus pesan itu",
+    "opsi_d": "Tidak menyebarkannya, mengingatkan pengirim dengan santun, dan melaporkan konten itu ke kanal aduan konten pemerintah",
+    "opsi_e": "Meneruskannya ke grup keluarga untuk meminta pendapat",
+    "bobot": {
+      "A": 3,
+      "B": 1,
+      "C": 4,
+      "D": 5,
+      "E": 2
+    },
+    "pembahasan_konsep": "Ujaran kebencian adalah pintu masuk radikalisme. ASN memutus penyebarannya dan ikut mencegahnya meluas.",
+    "pembahasan_pengecoh": "Opsi C berhenti di diri sendiri, tetapi pengirim tidak diingatkan. Opsi A pasif. Opsi E tetap ikut menyebarkan. Opsi B ikut menyebarkan kebencian.",
+    "pembahasan_cepat": "Putus rantainya, ingatkan, dan laporkan."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Anti Radikalisme",
+    "tingkat": "sulit",
+    "teks": "Seorang rekan kerja mulai mengatakan bahwa Pancasila tidak perlu dipatuhi. Ia mengajak Anda ikut kelompok kajian tertutup yang menolak dasar negara. Sikap Anda ...",
+    "opsi_a": "Ikut sekali untuk mengetahui isinya",
+    "opsi_b": "Menjauhi rekan itu tanpa memberi tahu siapa pun",
+    "opsi_c": "Menolak ajakan dan menjelaskan bahwa ASN wajib setia pada Pancasila",
+    "opsi_d": "Menolak ajakan tanpa penjelasan",
+    "opsi_e": "Menolak ajakan, mengajaknya berdialog dengan tenang tentang Pancasila sebagai dasar negara, dan melapor kepada atasan bila ajakan itu berlanjut",
+    "bobot": {
+      "A": 1,
+      "B": 2,
+      "C": 4,
+      "D": 3,
+      "E": 5
+    },
+    "pembahasan_konsep": "ASN wajib setia pada Pancasila dan UUD 1945. Ajakan menolak dasar negara perlu dicegah dengan dialog dan, bila perlu, dilaporkan.",
+    "pembahasan_pengecoh": "Opsi C tegas, tetapi belum mencegah ajakan meluas ke rekan lain. Opsi D tidak memberi pemahaman. Opsi B membiarkan masalah berkembang. Opsi A membuka diri terhadap pengaruh paham yang menolak dasar negara.",
+    "pembahasan_cepat": "Tolak, ajak dialog, dan laporkan bila berlanjut."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Anti Radikalisme",
+    "tingkat": "sedang",
+    "teks": "Di media sosial beredar ajakan berunjuk rasa dengan cara merusak fasilitas umum. Sikap Anda ...",
+    "opsi_a": "Tidak ikut, tidak menyebarkan, dan menyampaikan bahwa aspirasi bisa disalurkan secara damai sesuai hukum",
+    "opsi_b": "Ikut berunjuk rasa, tetapi tidak ikut merusak",
+    "opsi_c": "Bertanya di kolom komentar tentang tujuan aksi tersebut",
+    "opsi_d": "Menyebarkan ajakan itu karena setuju dengan tuntutannya",
+    "opsi_e": "Tidak ikut dan tidak menyebarkan ajakan itu",
+    "bobot": {
+      "A": 5,
+      "B": 2,
+      "C": 3,
+      "D": 1,
+      "E": 4
+    },
+    "pembahasan_konsep": "Menyampaikan pendapat dijamin, tetapi kekerasan dan perusakan bertentangan dengan hukum. ASN mendorong cara damai.",
+    "pembahasan_pengecoh": "Opsi E menjaga diri, tetapi pasif. Opsi C ikut meramaikan ajakan. Opsi B tetap ikut dalam aksi yang direncanakan merusak. Opsi D menyebarkan ajakan kekerasan.",
+    "pembahasan_cepat": "Tolak kekerasan, jangan sebarkan, dan dorong cara damai."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Anti Radikalisme",
+    "tingkat": "sedang",
+    "teks": "Seorang siswa bertanya kepada Anda mengapa Indonesia tidak berdasarkan satu agama saja. Sikap Anda ...",
+    "opsi_a": "Menyarankan ia bertanya kepada guru agama",
+    "opsi_b": "Menghindari pertanyaan karena dianggap sensitif",
+    "opsi_c": "Menjelaskan dengan bahasa sederhana sejarah kesepakatan para pendiri bangsa dan pentingnya Pancasila bagi masyarakat yang beragam",
+    "opsi_d": "Menjelaskan bahwa Pancasila adalah dasar negara yang disepakati bersama",
+    "opsi_e": "Memarahinya karena bertanya hal seperti itu",
+    "bobot": {
+      "A": 3,
+      "B": 2,
+      "C": 5,
+      "D": 4,
+      "E": 1
+    },
+    "pembahasan_konsep": "Pertanyaan tentang dasar negara adalah kesempatan menanamkan pemahaman kebangsaan. Jawaban yang jelas dan sabar mencegah pemahaman yang keliru.",
+    "pembahasan_pengecoh": "Opsi D benar, tetapi kurang penjelasan. Opsi A melempar pertanyaan. Opsi B membiarkan rasa ingin tahu dijawab sumber lain yang belum tentu benar. Opsi E membuat siswa takut bertanya.",
+    "pembahasan_cepat": "Jawab dengan sabar dan jelas, berdasarkan sejarah dan kesepakatan bangsa."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Anti Radikalisme",
+    "tingkat": "sulit",
+    "teks": "Tetangga baru Anda tertutup dan jarang bergaul. Beberapa warga mulai menuduhnya teroris tanpa bukti. Sikap Anda ...",
+    "opsi_a": "Ikut mengawasi rumahnya diam-diam",
+    "opsi_b": "Menyebarkan kecurigaan ke grup warga",
+    "opsi_c": "Menyapa tetangga baru dan mengajaknya ikut kegiatan warga",
+    "opsi_d": "Mengajak warga tidak berprasangka, menyapa dan mengenal tetangga baru, serta melapor ke RT hanya bila ada tanda nyata yang mencurigakan",
+    "opsi_e": "Tidak ikut berprasangka, tetapi juga tidak berbuat apa-apa",
+    "bobot": {
+      "A": 2,
+      "B": 1,
+      "C": 4,
+      "D": 5,
+      "E": 3
+    },
+    "pembahasan_konsep": "Mencegah radikalisme tidak sama dengan mencurigai orang tanpa bukti. Sikap terbuka dan waspada secara wajar menjaga kerukunan.",
+    "pembahasan_pengecoh": "Opsi C baik, tetapi prasangka warga lain belum diluruskan. Opsi E pasif. Opsi A ikut berprasangka. Opsi B menyebarkan tuduhan tanpa bukti.",
+    "pembahasan_cepat": "Rangkul, luruskan prasangka, dan waspada berdasarkan bukti."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Anti Radikalisme",
+    "tingkat": "sedang",
+    "teks": "Anda menemukan akun media sosial yang menyebarkan cara merakit bahan peledak. Sikap Anda ...",
+    "opsi_a": "Membagikan unggahan itu kepada teman untuk didiskusikan",
+    "opsi_b": "Memblokir akun tersebut",
+    "opsi_c": "Melaporkan akun itu ke platform dan aparat berwenang tanpa menyebarkan ulang isinya",
+    "opsi_d": "Melaporkan akun itu ke platform media sosial",
+    "opsi_e": "Membagikan tangkapan layarnya ke grup sebagai peringatan",
+    "bobot": {
+      "A": 1,
+      "B": 3,
+      "C": 5,
+      "D": 4,
+      "E": 2
+    },
+    "pembahasan_konsep": "Konten berbahaya harus dihentikan penyebarannya dan dilaporkan kepada pihak yang berwenang.",
+    "pembahasan_pengecoh": "Opsi D sudah melapor, tetapi aparat belum tahu. Opsi B melindungi diri saja. Opsi E ikut menyebarkan isi berbahaya meskipun berniat baik. Opsi A menyebarkan konten berbahaya.",
+    "pembahasan_cepat": "Laporkan ke platform dan aparat, jangan sebarkan."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Anti Radikalisme",
+    "tingkat": "mudah",
+    "teks": "Seorang rekan seagama mengajak Anda tidak bekerja sama dengan rekan beda agama dalam satu tim. Sikap Anda ...",
+    "opsi_a": "Ikut tidak bekerja sama",
+    "opsi_b": "Menolak ajakan, tetap bekerja sama dengan semua rekan, dan mengingatkan bahwa kerja tim tidak membeda-bedakan agama",
+    "opsi_c": "Menolak ajakan itu dengan sopan",
+    "opsi_d": "Tetap bekerja sama, tetapi tidak menanggapi ajakan itu",
+    "opsi_e": "Mengurangi interaksi dengan rekan beda agama agar tidak ada masalah",
+    "bobot": {
+      "A": 1,
+      "B": 5,
+      "C": 4,
+      "D": 3,
+      "E": 2
+    },
+    "pembahasan_konsep": "Sikap anti radikalisme mencakup menolak sikap eksklusif yang memecah belah. Kerja sama tidak dibatasi perbedaan agama.",
+    "pembahasan_pengecoh": "Opsi C menolak, tetapi tidak mengingatkan. Opsi D benar dalam tindakan, tetapi membiarkan ajakan. Opsi E mulai terpengaruh. Opsi A ikut memecah belah.",
+    "pembahasan_cepat": "Tolak sikap memecah belah dan tetap bekerja sama dengan semua."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Anti Radikalisme",
+    "tingkat": "sulit",
+    "teks": "Anda diundang menjadi pembicara dalam sebuah kegiatan. Belakangan Anda memastikan penyelenggaranya menyebarkan paham yang menolak NKRI. Sikap Anda ...",
+    "opsi_a": "Tidak memberi kabar apa pun kepada penyelenggara",
+    "opsi_b": "Tetap hadir, tetapi hanya membahas materi umum",
+    "opsi_c": "Membatalkan keikutsertaan, menjelaskan alasannya, dan melapor kepada atasan",
+    "opsi_d": "Tetap hadir dan menyesuaikan materi dengan pandangan penyelenggara",
+    "opsi_e": "Membatalkan keikutsertaan dengan alasan yang sopan",
+    "bobot": {
+      "A": 3,
+      "B": 2,
+      "C": 5,
+      "D": 1,
+      "E": 4
+    },
+    "pembahasan_konsep": "ASN setia pada NKRI dan tidak memberi panggung kepada kelompok yang menolaknya. Atasan perlu tahu agar instansi dapat bersikap.",
+    "pembahasan_pengecoh": "Opsi E tepat, tetapi instansi tidak mengetahui adanya kelompok itu. Opsi A tidak jelas sikapnya. Opsi B tetap memberi panggung dan kesan dukungan. Opsi D mendukung paham yang menolak NKRI.",
+    "pembahasan_cepat": "Jangan beri panggung. Batalkan, jelaskan, dan laporkan."
+  }
+]
