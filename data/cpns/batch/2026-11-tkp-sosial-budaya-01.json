@@ -1,0 +1,178 @@
+[
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Sosial Budaya",
+    "tingkat": "mudah",
+    "teks": "Anda ditempatkan di daerah yang adat istiadatnya berbeda dengan daerah asal Anda. Sikap Anda ...",
+    "opsi_a": "Mempelajari dan menghormati adat setempat serta menyesuaikan diri tanpa melanggar aturan kerja",
+    "opsi_b": "Mengajukan pindah tugas ke daerah asal",
+    "opsi_c": "Mengikuti adat setempat hanya saat diminta",
+    "opsi_d": "Bertanya kepada rekan setempat tentang kebiasaan yang perlu diperhatikan",
+    "opsi_e": "Bergaul dengan sesama pendatang saja",
+    "bobot": {
+      "A": 5,
+      "B": 1,
+      "C": 3,
+      "D": 4,
+      "E": 2
+    },
+    "pembahasan_konsep": "ASN bertugas di seluruh wilayah Indonesia yang beragam. Menghormati dan menyesuaikan diri dengan budaya setempat memudahkan tugas dan diterima masyarakat.",
+    "pembahasan_pengecoh": "Opsi D langkah yang baik, tetapi belum menyeluruh. Opsi C pasif. Opsi E membuat Anda terpisah dari masyarakat. Opsi B menghindari tugas.",
+    "pembahasan_cepat": "Pilih sikap belajar, menghormati, dan menyesuaikan diri."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Sosial Budaya",
+    "tingkat": "sedang",
+    "teks": "Seorang rekan kerja sering mengejek logat daerah rekan lain. Sikap Anda ...",
+    "opsi_a": "Menegur dengan sopan dan mengingatkan bahwa perbedaan logat harus dihormati",
+    "opsi_b": "Ikut tertawa agar suasana tetap akrab",
+    "opsi_c": "Ikut mengejek agar diterima kelompok",
+    "opsi_d": "Tidak ikut tertawa saat ejekan terjadi",
+    "opsi_e": "Mendukung rekan yang diejek dan mengajaknya berbicara",
+    "bobot": {
+      "A": 5,
+      "B": 2,
+      "C": 1,
+      "D": 3,
+      "E": 4
+    },
+    "pembahasan_konsep": "Keragaman logat dan budaya harus dihargai. Membiarkan ejekan bisa melukai dan merusak kerukunan kerja.",
+    "pembahasan_pengecoh": "Opsi E baik untuk korban, tetapi perilaku pengejek tidak berubah. Opsi D tidak mendukung ejekan, tetapi juga tidak menghentikannya. Opsi B ikut membenarkan ejekan. Opsi C ikut merendahkan.",
+    "pembahasan_cepat": "Hentikan perilaku yang merendahkan, dengan cara yang sopan."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Sosial Budaya",
+    "tingkat": "sedang",
+    "teks": "Rapat kantor dijadwalkan pada hari raya keagamaan yang dirayakan sebagian pegawai. Anda panitia rapat. Sikap Anda ...",
+    "opsi_a": "Menganggap pegawai yang tidak hadir kurang disiplin",
+    "opsi_b": "Tetap menjadwalkan rapat, tetapi memastikan notulen dikirim kepada pegawai yang merayakan",
+    "opsi_c": "Meminta pegawai yang merayakan menunda perayaannya",
+    "opsi_d": "Tetap mengadakan rapat karena jadwal sudah ditetapkan",
+    "opsi_e": "Mengusulkan jadwal lain agar semua pegawai bisa hadir dan tetap merayakan hari rayanya",
+    "bobot": {
+      "A": 1,
+      "B": 4,
+      "C": 2,
+      "D": 3,
+      "E": 5
+    },
+    "pembahasan_konsep": "Menghargai keragaman agama berarti memberi ruang bagi setiap orang menjalankan ibadahnya, termasuk saat menyusun jadwal kerja.",
+    "pembahasan_pengecoh": "Opsi B peduli, tetapi pegawai tetap tidak bisa ikut memberi pendapat. Opsi D kaku dan mengabaikan keragaman. Opsi C memaksa pegawai mengorbankan ibadahnya. Opsi A tidak adil.",
+    "pembahasan_cepat": "Pilih jadwal yang memungkinkan semua orang hadir tanpa mengorbankan ibadah."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Sosial Budaya",
+    "tingkat": "sedang",
+    "teks": "Seorang warga lanjut usia hanya bisa berbicara dalam bahasa daerah yang tidak Anda kuasai. Sikap Anda ...",
+    "opsi_a": "Meminta warga datang lagi bersama penerjemah",
+    "opsi_b": "Berkomunikasi dengan bahasa Indonesia yang sederhana dan pelan",
+    "opsi_c": "Melayani seadanya tanpa memastikan warga paham",
+    "opsi_d": "Menegaskan bahwa warga harus memakai bahasa Indonesia",
+    "opsi_e": "Meminta bantuan rekan yang menguasai bahasa itu, sambil tetap berusaha berkomunikasi dengan bahasa sederhana dan isyarat",
+    "bobot": {
+      "A": 3,
+      "B": 4,
+      "C": 2,
+      "D": 1,
+      "E": 5
+    },
+    "pembahasan_konsep": "Pelayanan harus menjangkau semua warga, termasuk yang tidak lancar berbahasa Indonesia. Petugas mencari cara agar pesan tersampaikan.",
+    "pembahasan_pengecoh": "Opsi B berusaha, tetapi warga mungkin tetap tidak paham. Opsi A menunda layanan. Opsi C tidak memastikan warga paham. Opsi D tidak menghargai keterbatasan warga.",
+    "pembahasan_cepat": "Cari jembatan bahasa agar warga benar-benar terlayani."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Sosial Budaya",
+    "tingkat": "mudah",
+    "teks": "Lingkungan rumah dinas Anda mengadakan kerja bakti pada hari Minggu. Sikap Anda ...",
+    "opsi_a": "Tidak ikut karena hari Minggu waktu istirahat",
+    "opsi_b": "Menyumbang konsumsi tetapi tidak ikut bekerja",
+    "opsi_c": "Ikut kerja bakti dan mengajak keluarga",
+    "opsi_d": "Ikut hanya jika ketua RT datang",
+    "opsi_e": "Ikut kerja bakti meskipun hanya sebentar",
+    "bobot": {
+      "A": 1,
+      "B": 3,
+      "C": 5,
+      "D": 2,
+      "E": 4
+    },
+    "pembahasan_konsep": "Gotong royong adalah budaya bangsa yang mempererat hubungan dengan masyarakat sekitar. ASN sebaiknya menjadi contoh.",
+    "pembahasan_pengecoh": "Opsi E ikut terlibat, tetapi kurang penuh. Opsi B membantu, tetapi tidak ikut bersama warga. Opsi D ikut karena orang lain, bukan karena kesadaran. Opsi A tidak peduli pada lingkungan.",
+    "pembahasan_cepat": "Ikut terlibat langsung dan menjadi contoh."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Sosial Budaya",
+    "tingkat": "sulit",
+    "teks": "Menjelang pemilu, perdebatan tentang pilihan politik memanas di grup percakapan kantor. Sikap Anda ...",
+    "opsi_a": "Mengingatkan dengan santun bahwa ASN wajib netral, lalu mengajak kembali membahas pekerjaan",
+    "opsi_b": "Membela calon pilihan Anda agar rekan lain berubah pikiran",
+    "opsi_c": "Diam dan hanya membaca",
+    "opsi_d": "Keluar dari percakapan itu tanpa berkomentar",
+    "opsi_e": "Ikut berpendapat, tetapi dengan bahasa yang sopan",
+    "bobot": {
+      "A": 5,
+      "B": 1,
+      "C": 3,
+      "D": 4,
+      "E": 2
+    },
+    "pembahasan_konsep": "ASN wajib netral dalam politik praktis. Menjaga suasana kerja tetap rukun di tengah perbedaan pilihan politik adalah bagian dari sikap sosial yang baik.",
+    "pembahasan_pengecoh": "Opsi D menjaga diri, tetapi tidak membantu meredakan perdebatan. Opsi C pasif. Opsi E tetap ikut berdebat politik. Opsi B melanggar netralitas dan memperuncing perbedaan.",
+    "pembahasan_cepat": "Ingatkan netralitas ASN dan kembalikan fokus ke pekerjaan."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Sosial Budaya",
+    "tingkat": "mudah",
+    "teks": "Rekan baru dari daerah lain belum terbiasa dengan makanan setempat dan sering makan sendirian. Sikap Anda ...",
+    "opsi_a": "Mengejek kebiasaan makannya",
+    "opsi_b": "Mengajaknya makan bersama dan mengenalkan pilihan makanan yang cocok untuknya",
+    "opsi_c": "Membicarakan kebiasaannya dengan rekan lain",
+    "opsi_d": "Membiarkan karena itu pilihan pribadinya",
+    "opsi_e": "Menanyakan kebutuhannya dan memberi tahu tempat makan yang sesuai",
+    "bobot": {
+      "A": 1,
+      "B": 5,
+      "C": 2,
+      "D": 3,
+      "E": 4
+    },
+    "pembahasan_konsep": "Kepekaan sosial terlihat dari kepedulian pada rekan yang sedang beradaptasi, tanpa memaksakan kebiasaan sendiri.",
+    "pembahasan_pengecoh": "Opsi E peduli, tetapi belum mengajaknya bergabung. Opsi D menghormati, tetapi tidak membantu ia beradaptasi. Opsi C menjadikannya bahan pembicaraan. Opsi A merendahkan.",
+    "pembahasan_cepat": "Pilih sikap peduli yang membuat rekan merasa diterima."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Sosial Budaya",
+    "tingkat": "sulit",
+    "teks": "Rekan Anda menggunakan kursi roda dan kesulitan menuju ruang rapat di lantai dua yang tidak memiliki lift. Sikap Anda ...",
+    "opsi_a": "Mengusulkan rapat dipindah ke ruang yang mudah diakses dan menyampaikan kebutuhan akses itu kepada bagian umum",
+    "opsi_b": "Membantu rekan itu naik ke lantai dua setiap ada rapat",
+    "opsi_c": "Menganggap hal itu bukan urusan Anda",
+    "opsi_d": "Menunggu rekan itu meminta bantuan",
+    "opsi_e": "Mengirim hasil rapat kepadanya setelah rapat selesai",
+    "bobot": {
+      "A": 5,
+      "B": 4,
+      "C": 1,
+      "D": 2,
+      "E": 3
+    },
+    "pembahasan_konsep": "Lingkungan kerja yang inklusif memberi kesempatan yang sama bagi penyandang disabilitas. Solusi terbaik mengatasi hambatan, bukan sekadar membantu sesekali.",
+    "pembahasan_pengecoh": "Opsi B menolong, tetapi berisiko dan tidak menyelesaikan hambatan. Opsi E membuat rekan tidak bisa ikut berpendapat dalam rapat. Opsi D pasif. Opsi C tidak peduli.",
+    "pembahasan_cepat": "Pilih solusi yang menghapus hambatan akses untuk seterusnya."
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Pelayanan Publik",
+    "tingkat": "sedang",
+    "teks": "Seorang warga sudah antre lama, tetapi berkasnya ternyata belum lengkap. Antrean di belakangnya masih panjang. Sikap Anda ...",
+    "opsi_a": "Menolak berkas tanpa penjelasan karena antrean masih panjang",
+    "opsi_b": "Menjelaskan berkas yang kurang dan meminta warga kembali setelah berkasnya lengkap",
+    "opsi_c": "Menjelaskan dengan sopan berkas yang kurang, memberi daftar tertulis, dan memberi tahu cara melengkapinya tanpa harus antre dari awal bila aturan membolehkan",
+    "opsi_d": "Meminta warga bertanya kepada petugas informasi tentang kekurangan berkasnya",
+    "opsi_e": "Menerima berkas yang belum lengkap agar warga tidak kecewa, walaupun aturannya tidak membolehkan",
+    "bobot": {
+      "A": 1,
+      "B": 4,
+      "C": 5,
+      "D": 3,
+      "E": 2
+    },
+    "pembahasan_konsep": "Pelayanan publik yang baik tetap taat aturan, tetapi juga memudahkan warga dengan penjelasan yang jelas dan solusi yang bisa langsung dipakai.",
+    "pembahasan_pengecoh": "Opsi B sudah menjelaskan, tetapi belum memudahkan langkah warga berikutnya. Opsi D melempar tugas ke petugas lain. Opsi E terlihat ramah, tetapi melanggar aturan. Opsi A tidak melayani sama sekali.",
+    "pembahasan_cepat": "Pilih sikap yang taat aturan sekaligus memberi solusi nyata kepada warga."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Pelayanan Publik",
+    "tingkat": "sedang",
+    "teks": "Sistem layanan sedang gangguan sehingga antrean tertahan. Seorang warga marah-marah di depan loket Anda. Sikap Anda ...",
+    "opsi_a": "Membalas dengan nada tinggi agar warga berhenti marah",
+    "opsi_b": "Mengalihkan warga ke rekan lain agar Anda tidak perlu menghadapinya",
+    "opsi_c": "Meminta maaf dan menjelaskan bahwa sistem sedang gangguan",
+    "opsi_d": "Meminta warga menunggu dengan sabar sampai sistem pulih",
+    "opsi_e": "Tetap tenang, meminta maaf, menjelaskan gangguan, lalu memberi perkiraan waktu dan pilihan menunggu atau dihubungi kembali",
+    "bobot": {
+      "A": 1,
+      "B": 2,
+      "C": 4,
+      "D": 3,
+      "E": 5
+    },
+    "pembahasan_konsep": "Warga yang marah perlu ditenangkan dengan empati, informasi yang jujur, dan pilihan yang jelas. Petugas tetap menjaga emosi.",
+    "pembahasan_pengecoh": "Opsi C sudah sopan dan jujur, tetapi belum memberi kepastian atau pilihan. Opsi D tanpa penjelasan, sehingga warga tetap bingung. Opsi B menghindar dari tanggung jawab. Opsi A memperburuk keadaan.",
+    "pembahasan_cepat": "Urutan ideal: tenang, minta maaf, jelaskan, beri pilihan."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Pelayanan Publik",
+    "tingkat": "mudah",
+    "teks": "Kerabat dekat Anda datang ke kantor dan meminta didahulukan dalam antrean layanan. Sikap Anda ...",
+    "opsi_a": "Mendahulukan kerabat hanya jika antrean sedang sepi",
+    "opsi_b": "Langsung mendahulukan karena masih keluarga",
+    "opsi_c": "Dengan ramah menolak dan menjelaskan bahwa semua warga dilayani sesuai nomor antrean",
+    "opsi_d": "Meminta kerabat mengambil nomor antrean seperti warga lain",
+    "opsi_e": "Menyarankan kerabat datang lebih pagi besok agar cepat dilayani",
+    "bobot": {
+      "A": 2,
+      "B": 1,
+      "C": 5,
+      "D": 4,
+      "E": 3
+    },
+    "pembahasan_konsep": "Pelayanan publik harus adil dan tidak membeda-bedakan. Hubungan keluarga tidak boleh memberi hak istimewa.",
+    "pembahasan_pengecoh": "Opsi D sudah adil, tetapi kurang disertai penjelasan agar kerabat memahami. Opsi E tidak menjawab permintaan hari ini. Opsi A tetap membuka peluang pilih kasih. Opsi B jelas melanggar keadilan layanan.",
+    "pembahasan_cepat": "Semua warga sama di depan layanan. Tolak dengan ramah dan beri alasan."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Pelayanan Publik",
+    "tingkat": "mudah",
+    "teks": "Seorang warga lanjut usia kesulitan mengisi formulir daring di komputer layanan kantor. Sikap Anda ...",
+    "opsi_a": "Meminta warga datang lagi bersama orang yang paham teknologi",
+    "opsi_b": "Memberikan buku panduan pengisian untuk dibaca sendiri",
+    "opsi_c": "Mengisikan formulir untuknya setelah meminta data darinya",
+    "opsi_d": "Meminta anggota keluarga yang mengantar untuk membantunya",
+    "opsi_e": "Mendampinginya mengisi langkah demi langkah sambil menjelaskan agar ia paham",
+    "bobot": {
+      "A": 1,
+      "B": 2,
+      "C": 4,
+      "D": 3,
+      "E": 5
+    },
+    "pembahasan_konsep": "Pelayanan yang baik memperhatikan kelompok rentan, termasuk warga lanjut usia, dan membantu mereka sampai urusan selesai.",
+    "pembahasan_pengecoh": "Opsi C menyelesaikan urusan, tetapi warga tidak belajar dan data diisi orang lain. Opsi D bergantung pada orang lain yang belum tentu ada. Opsi B kurang membantu warga yang memang kesulitan. Opsi A menunda layanan dan memberatkan warga.",
+    "pembahasan_cepat": "Pilih bantuan langsung yang membuat warga terlayani dan paham."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Pelayanan Publik",
+    "tingkat": "sedang",
+    "teks": "Anda melihat informasi syarat layanan di papan pengumuman sudah tidak sesuai dengan aturan terbaru. Sikap Anda ...",
+    "opsi_a": "Melaporkan kepada atasan, mengusulkan pembaruan segera, dan sementara itu menjelaskan syarat terbaru kepada setiap warga yang datang",
+    "opsi_b": "Melaporkan kepada atasan agar pengumuman diperbarui",
+    "opsi_c": "Menjelaskan syarat terbaru hanya kepada warga yang bertanya",
+    "opsi_d": "Menunggu ada keluhan warga sebelum melapor",
+    "opsi_e": "Membiarkan karena mengurus papan pengumuman bukan tugas Anda",
+    "bobot": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "pembahasan_konsep": "Informasi layanan harus benar dan mudah diakses. Pegawai yang peduli segera memperbaiki informasi yang keliru agar warga tidak dirugikan.",
+    "pembahasan_pengecoh": "Opsi B sudah tepat, tetapi warga yang datang sebelum papan diperbarui masih bisa salah paham. Opsi C hanya menolong sebagian warga. Opsi D menunggu masalah muncul. Opsi E tidak peduli pada layanan.",
+    "pembahasan_cepat": "Perbaiki sumber masalah dan lindungi warga selama perbaikan berjalan."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Pelayanan Publik",
+    "tingkat": "mudah",
+    "teks": "Setelah selesai dilayani, seorang warga menyodorkan amplop berisi uang sebagai ucapan terima kasih. Sikap Anda ...",
+    "opsi_a": "Menerima lalu menyerahkannya ke kas kantor tanpa melapor",
+    "opsi_b": "Menerima karena warga memberi dengan ikhlas",
+    "opsi_c": "Menolak dengan sopan dan menjelaskan bahwa layanan tidak dipungut biaya tambahan apa pun",
+    "opsi_d": "Menolak dengan sopan",
+    "opsi_e": "Menyarankan warga memasukkan uang itu ke kotak amal",
+    "bobot": {
+      "A": 2,
+      "B": 1,
+      "C": 5,
+      "D": 4,
+      "E": 3
+    },
+    "pembahasan_konsep": "Pegawai tidak boleh menerima imbalan atas layanan yang menjadi tugasnya. Menolak sambil menjelaskan juga mendidik warga.",
+    "pembahasan_pengecoh": "Opsi D sudah benar, tetapi tanpa penjelasan warga bisa mengulanginya pada petugas lain. Opsi E mengalihkan pemberian tanpa menjelaskan aturan. Opsi A tetap menerima dan tidak jelas pertanggungjawabannya. Opsi B menerima imbalan, yang bisa tergolong gratifikasi.",
+    "pembahasan_cepat": "Tolak dan jelaskan bahwa layanan tanpa biaya tambahan."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Pelayanan Publik",
+    "tingkat": "sedang",
+    "teks": "Jam layanan hampir berakhir, tetapi masih ada tiga warga yang sudah mendapat nomor antrean. Sikap Anda ...",
+    "opsi_a": "Melayani satu warga, sedangkan sisanya diminta kembali besok",
+    "opsi_b": "Melayani ketiganya, tetapi meminta mereka mempersingkat penjelasan",
+    "opsi_c": "Tetap melayani ketiganya sampai selesai dengan standar layanan yang sama",
+    "opsi_d": "Menutup loket tepat waktu tanpa penjelasan",
+    "opsi_e": "Mendata ketiganya dan menjanjikan layanan pertama besok pagi",
+    "bobot": {
+      "A": 2,
+      "B": 4,
+      "C": 5,
+      "D": 1,
+      "E": 3
+    },
+    "pembahasan_konsep": "Warga yang sudah mendapat nomor antrean berhak dilayani. Pelayanan yang baik tidak menurunkan mutu karena waktu hampir habis.",
+    "pembahasan_pengecoh": "Opsi B tetap melayani, tetapi bisa menurunkan mutu layanan. Opsi E memberi kepastian, tetapi menunda hak warga. Opsi A tidak adil bagi dua warga lainnya. Opsi D mengabaikan warga.",
+    "pembahasan_cepat": "Yang sudah antre wajib dilayani tuntas dengan mutu yang sama."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Pelayanan Publik",
+    "tingkat": "sulit",
+    "teks": "Seorang warga menulis keluhan di media sosial instansi bahwa Anda tidak ramah saat melayaninya. Sikap Anda ...",
+    "opsi_a": "Mencari tahu identitas warga itu untuk menegurnya",
+    "opsi_b": "Melapor kepada atasan dan meminta saran cara menanggapi",
+    "opsi_c": "Introspeksi diri tanpa menanggapi keluhan itu",
+    "opsi_d": "Menerima keluhan dengan terbuka, menanggapi melalui kanal instansi sesuai prosedur, meminta maaf, dan memperbaiki sikap",
+    "opsi_e": "Menjelaskan di kolom komentar bahwa warga itu juga tidak sopan",
+    "bobot": {
+      "A": 1,
+      "B": 4,
+      "C": 3,
+      "D": 5,
+      "E": 2
+    },
+    "pembahasan_konsep": "Keluhan adalah masukan untuk memperbaiki layanan. Pegawai menanggapinya dengan terbuka, lewat jalur instansi, dan diikuti perbaikan nyata.",
+    "pembahasan_pengecoh": "Opsi B sudah baik, tetapi belum ada tanggapan dan perbaikan langsung. Opsi C memperbaiki diri, tetapi warga tidak tahu keluhannya diterima. Opsi E membalas keluhan di depan publik. Opsi A bersifat membalas dendam dan menakutkan warga.",
+    "pembahasan_cepat": "Keluhan dijawab dengan maaf, tanggapan lewat jalur yang benar, dan perbaikan."
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Profesionalisme",
+    "tingkat": "sedang",
+    "teks": "Beberapa tugas Anda memiliki tenggat yang hampir bersamaan. Sikap Anda ...",
+    "opsi_a": "Mengerjakan sesuai urutan tenggat sambil lembur",
+    "opsi_b": "Menyusun prioritas berdasarkan kepentingan dan tenggat, lalu menyampaikan kemungkinan kendala kepada atasan sejak awal",
+    "opsi_c": "Mengerjakan semuanya seadanya agar cepat selesai",
+    "opsi_d": "Mengerjakan tugas yang paling mudah lebih dulu",
+    "opsi_e": "Meminta perpanjangan untuk semua tenggat",
+    "bobot": {
+      "A": 4,
+      "B": 5,
+      "C": 1,
+      "D": 3,
+      "E": 2
+    },
+    "pembahasan_konsep": "Profesional berarti mampu mengelola waktu, menentukan prioritas, dan berkomunikasi terbuka bila ada kendala.",
+    "pembahasan_pengecoh": "Opsi A bertanggung jawab, tetapi tanpa komunikasi dan prioritas yang jelas. Opsi D bisa membuat tugas penting terlambat. Opsi E menghindari tanggung jawab. Opsi C menurunkan mutu kerja.",
+    "pembahasan_cepat": "Tentukan prioritas dan komunikasikan sejak awal."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Profesionalisme",
+    "tingkat": "mudah",
+    "teks": "Anda menemukan kesalahan pada laporan yang sudah Anda kirim kepada atasan. Sikap Anda ...",
+    "opsi_a": "Segera memberi tahu atasan, menjelaskan kesalahannya, dan mengirim versi perbaikan",
+    "opsi_b": "Mengirim versi perbaikan dengan catatan singkat",
+    "opsi_c": "Menyalahkan rekan yang memberikan data",
+    "opsi_d": "Menunggu apakah atasan menyadarinya",
+    "opsi_e": "Memperbaiki di arsip pribadi tanpa memberi tahu siapa pun",
+    "bobot": {
+      "A": 5,
+      "B": 4,
+      "C": 1,
+      "D": 2,
+      "E": 3
+    },
+    "pembahasan_konsep": "Profesional berarti jujur mengakui kesalahan dan segera memperbaikinya.",
+    "pembahasan_pengecoh": "Opsi B sudah memperbaiki, tetapi kurang terbuka menjelaskan. Opsi E membuat atasan tetap memegang laporan yang salah. Opsi D menutupi kesalahan. Opsi C melempar tanggung jawab.",
+    "pembahasan_cepat": "Akui, jelaskan, perbaiki."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Profesionalisme",
+    "tingkat": "sedang",
+    "teks": "Atasan memberi kritik tajam atas hasil kerja Anda di depan tim. Sikap Anda ...",
+    "opsi_a": "Menerima dengan tenang, mencatat masukannya, dan memperbaiki hasil kerja",
+    "opsi_b": "Membalas dengan menyinggung kesalahan atasan",
+    "opsi_c": "Menerima kritik, lalu meminta penjelasan lebih rinci setelah rapat",
+    "opsi_d": "Diam, tetapi merasa tersinggung",
+    "opsi_e": "Membela diri dengan menjelaskan alasan di depan tim",
+    "bobot": {
+      "A": 5,
+      "B": 1,
+      "C": 4,
+      "D": 3,
+      "E": 2
+    },
+    "pembahasan_konsep": "Kritik adalah bahan perbaikan. Sikap profesional adalah menerimanya dengan tenang dan menindaklanjutinya.",
+    "pembahasan_pengecoh": "Opsi C baik, tetapi belum langsung menunjukkan perbaikan. Opsi D menyimpan perasaan negatif. Opsi E defensif. Opsi B merusak hubungan kerja.",
+    "pembahasan_cepat": "Terima, catat, perbaiki."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Profesionalisme",
+    "tingkat": "sedang",
+    "teks": "Anda diberi tugas yang berada di luar keahlian Anda. Sikap Anda ...",
+    "opsi_a": "Menerima tugas dan meminta pendampingan dari rekan yang ahli",
+    "opsi_b": "Menerima tugas, mempelajari hal yang dibutuhkan, dan berkonsultasi dengan rekan yang ahli",
+    "opsi_c": "Menolak karena bukan bidang Anda",
+    "opsi_d": "Menerima tugas dan mengerjakannya sebisanya",
+    "opsi_e": "Meminta atasan memberikan tugas itu kepada orang lain",
+    "bobot": {
+      "A": 4,
+      "B": 5,
+      "C": 1,
+      "D": 3,
+      "E": 2
+    },
+    "pembahasan_konsep": "Profesional berarti mau belajar dan mengembangkan kemampuan untuk menyelesaikan tugas dengan baik.",
+    "pembahasan_pengecoh": "Opsi A baik, tetapi masih bergantung pada pendamping. Opsi D berisiko hasilnya kurang bermutu. Opsi E menghindari tugas. Opsi C menolak tanggung jawab.",
+    "pembahasan_cepat": "Terima, pelajari, dan konsultasikan."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Profesionalisme",
+    "tingkat": "mudah",
+    "teks": "Rekan Anda meminta Anda menandatangani daftar hadir rapat untuknya karena ia akan terlambat. Sikap Anda ...",
+    "opsi_a": "Menolak dengan sopan",
+    "opsi_b": "Menolak dengan sopan dan menyarankan ia menjelaskan keterlambatannya kepada panitia",
+    "opsi_c": "Menandatanganinya sekaligus menuliskan jam datang yang lebih awal untuknya",
+    "opsi_d": "Menandatanganinya karena ia pasti datang",
+    "opsi_e": "Bertanya dulu kepada panitia apakah hal itu boleh",
+    "bobot": {
+      "A": 4,
+      "B": 5,
+      "C": 1,
+      "D": 2,
+      "E": 3
+    },
+    "pembahasan_konsep": "Daftar hadir adalah catatan kejujuran. Menandatangani untuk orang lain sama dengan memalsukan data.",
+    "pembahasan_pengecoh": "Opsi A benar, tetapi tanpa saran yang membantu rekan. Opsi E ragu-ragu pada hal yang jelas tidak boleh. Opsi D memalsukan tanda tangan. Opsi C memalsukan tanda tangan dan waktu.",
+    "pembahasan_cepat": "Jangan memalsukan daftar hadir, tetapi bantu rekan dengan saran yang jujur."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Profesionalisme",
+    "tingkat": "mudah",
+    "teks": "Pekerjaan Anda hari ini sudah selesai sebelum jam kerja berakhir. Sikap Anda ...",
+    "opsi_a": "Membuka media sosial sambil menunggu jam pulang",
+    "opsi_b": "Mempelajari materi yang mendukung tugas berikutnya",
+    "opsi_c": "Pulang lebih awal tanpa izin",
+    "opsi_d": "Merapikan arsip dan meja kerja",
+    "opsi_e": "Memeriksa ulang hasil kerja, lalu menawarkan bantuan kepada rekan atau atasan",
+    "bobot": {
+      "A": 2,
+      "B": 4,
+      "C": 1,
+      "D": 3,
+      "E": 5
+    },
+    "pembahasan_konsep": "Waktu kerja dipakai sebaik-baiknya untuk memastikan mutu dan membantu tim.",
+    "pembahasan_pengecoh": "Opsi B produktif, tetapi belum memastikan mutu dan membantu tim. Opsi D berguna, tetapi kurang berdampak. Opsi A membuang waktu kerja. Opsi C melanggar disiplin.",
+    "pembahasan_cepat": "Periksa ulang, lalu bantu yang lain."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Profesionalisme",
+    "tingkat": "sulit",
+    "teks": "Atasan meminta Anda lembur mendadak untuk menyelesaikan laporan penting, padahal Anda sudah berjanji menghadiri acara keluarga. Sikap Anda ...",
+    "opsi_a": "Menjelaskan keadaan kepada atasan dan menawarkan jalan keluar, misalnya menyelesaikan sebagian malam ini dari rumah atau datang lebih pagi besok",
+    "opsi_b": "Menolak lembur tanpa menawarkan jalan keluar",
+    "opsi_c": "Membatalkan janji keluarga dan lembur sampai laporan selesai",
+    "opsi_d": "Lembur sebentar, lalu pulang walaupun laporan belum selesai",
+    "opsi_e": "Berpura-pura sakit agar tidak diminta lembur",
+    "bobot": {
+      "A": 5,
+      "B": 2,
+      "C": 4,
+      "D": 3,
+      "E": 1
+    },
+    "pembahasan_konsep": "Profesional berarti bertanggung jawab atas tugas sambil berkomunikasi jujur tentang keadaan, sehingga ada jalan keluar yang baik bagi semua.",
+    "pembahasan_pengecoh": "Opsi C mengutamakan tugas, tetapi tanpa mencoba berkomunikasi. Opsi D meninggalkan tugas setengah jalan. Opsi B tidak bertanggung jawab atas tugas penting. Opsi E tidak jujur.",
+    "pembahasan_cepat": "Jujur tentang keadaan, tetapi tetap tawarkan cara agar tugas selesai."
+  },
+  {
+    "jenis_ujian": "SKD",
+    "subtes": "TKP",
+    "subtopik": "Profesionalisme",
+    "tingkat": "sulit",
+    "teks": "Ada peluang kenaikan jabatan dengan syarat mengikuti sertifikasi kompetensi. Anda merasa sudah senior dan berpengalaman. Sikap Anda ...",
+    "opsi_a": "Mencari cara agar sertifikat bisa didapat tanpa mengikuti ujian",
+    "opsi_b": "Mengikuti sertifikasi karena itu syarat kenaikan jabatan",
+    "opsi_c": "Meminta pengecualian karena masa kerja Anda panjang",
+    "opsi_d": "Menunda sertifikasi sampai ada waktu luang",
+    "opsi_e": "Mengikuti sertifikasi dengan sungguh-sungguh sebagai bagian dari pengembangan diri",
+    "bobot": {
+      "A": 1,
+      "B": 4,
+      "C": 2,
+      "D": 3,
+      "E": 5
+    },
+    "pembahasan_konsep": "Pengalaman tidak menggantikan pembuktian kompetensi. Profesional terus belajar dan mengikuti aturan yang berlaku bagi semua.",
+    "pembahasan_pengecoh": "Opsi B ikut, tetapi motivasinya sebatas syarat. Opsi D menunda pengembangan diri. Opsi C meminta perlakuan khusus. Opsi A tidak jujur.",
+    "pembahasan_cepat": "Pilih yang taat aturan dan melihat sertifikasi sebagai cara berkembang."
+  }
+]
